@@ -1,0 +1,8 @@
+<div class="container">
+  <h2>Accueil</h2>
+  <div class="user-info" *ngIf="userData">
+    <p *ngIf="userData.nom"><strong>Nom :</strong> {{ userData.nom }}</p>
+    <p><strong>Email :</strong> {{ userData.email }}</p>
+  </div>
+  <button (click)="logout()">Se déconnecter</button>
+</div>
